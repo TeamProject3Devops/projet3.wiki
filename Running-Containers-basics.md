@@ -21,4 +21,4 @@ docker container stop nginx
 Start a stopped container:
 docker container start nginx
 Delete a container (but it must be stopped first):
-docker
+docker container rm nginx
